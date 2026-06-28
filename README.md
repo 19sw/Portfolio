@@ -11,10 +11,6 @@ Portfolio/
   script.js
   README.md
   start.command
-  videos/
-    .gitkeep
-  images/
-    .gitkeep
 ```
 
 ## 如何本地打开网站
@@ -48,48 +44,33 @@ http://127.0.0.1:5500/index.html
 
 - `title`：作品标题
 - `description`：作品描述
-- `type`：视频类型
-- `videoSrc`：本地 mp4 文件路径
-- `embedUrl`：YouTube 或 Vimeo 嵌入链接
-- `watchUrl`：点击 Watch Video 后打开的链接
+- `type`：保持 `"youtube"`
+- `youtubeId`：YouTube 视频 ID
 
-## 使用本地 mp4 视频
+## 使用 YouTube 视频 ID
 
-1. 把你的 mp4 文件放进 `videos/` 文件夹。
-2. 在 `script.js` 里把作品的 `type` 改成 `"local"`。
-3. 把 `videoSrc` 改成你的视频文件路径。
+YouTube 视频链接通常长这样：
 
-示例：
-
-```js
-type: "local",
-videoSrc: "videos/my-video.mp4",
-watchUrl: "videos/my-video.mp4"
+```text
+https://www.youtube.com/watch?v=KjJwBmdJgPU
 ```
 
-## 使用 YouTube 或 Vimeo
+这里的 YouTube 视频 ID 是：
 
-YouTube 和 Vimeo 需要使用嵌入链接。
+```text
+KjJwBmdJgPU
+```
 
-YouTube 示例：
+把这个 ID 放进 `script.js` 的 `youtubeId`：
 
 ```js
 type: "youtube",
-embedUrl: "https://www.youtube.com/embed/YOUR_VIDEO_ID",
-watchUrl: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+youtubeId: "KjJwBmdJgPU"
 ```
 
-Vimeo 示例：
+如果要换成另一个 YouTube 视频，只需要替换 `youtubeId` 后面的内容。
 
-```js
-type: "vimeo",
-embedUrl: "https://player.vimeo.com/video/YOUR_VIDEO_ID",
-watchUrl: "https://vimeo.com/YOUR_VIDEO_ID"
-```
-
-## 使用 Google Drive 或普通视频链接
-
-如果视频不能直接嵌入网页，可以把普通链接放在 `watchUrl` 里，让别人点击 Watch Video 到新页面观看。
+这个网页现在不再使用本地 mp4 文件作为作品视频来源。
 
 ## 如何替换联系方式
 

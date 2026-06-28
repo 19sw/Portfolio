@@ -22,43 +22,48 @@
   <main>
     <section id="home" class="hero section">
       <div class="hero-content">
-        <p class="eyebrow">DiFeng Liu</p>
-        <h1>Video Editor Portfolio</h1>
+        <p class="hero-name">DiFeng Liu</p>
+        <p class="eyebrow">Beginner Video Editor</p>
+        <h1 class="hero-title" aria-label="Hello, I'm DiFeng Liu">
+          <span>HELLO</span>
+          <span>I'M</span>
+          <span>DIFENG</span>
+          <span>LIU</span>
+        </h1>
         <p class="hero-text">
-          I am a beginner video editor who enjoys creating clean, engaging,
-          and story-driven videos.
+          Beginner video editor focused on short-form content, pacing, and visual storytelling.
         </p>
-        <a class="primary-button" href="#work">View My Work</a>
+        <div class="hero-actions">
+          <a class="primary-button" href="#work">View My Work</a>
+          <span class="hero-note">Short-form edits / clean pacing / visual stories</span>
+        </div>
       </div>
 
-      <div class="hero-preview" aria-label="Video editing preview illustration">
+      <div class="hero-preview" aria-label="Video player visual mockup">
+        <div class="preview-toolbar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
         <div class="preview-screen">
-          <span class="play-dot"></span>
-        </div>
-        <div class="timeline">
-          <span></span>
-          <span></span>
-          <span></span>
+          <div class="motion-visual" aria-hidden="true">
+            <span class="motion-orb motion-orb-main"></span>
+            <span class="motion-orb motion-orb-secondary"></span>
+            <span class="motion-orb motion-orb-accent"></span>
+            <span class="motion-noise"></span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">About Me</p>
-        <h2>Learning video editing, one project at a time.</h2>
-      </div>
-      <p class="about-text">
-        I am a student who is currently learning video editing. I am interested
-        in short-form content, visual storytelling, pacing, and how editing can
-        make a simple idea feel clear and engaging.
-      </p>
-    </section>
-
-    <section id="work" class="section">
+    <section id="work" class="section work-section">
       <div class="section-heading">
         <p class="eyebrow">My Work</p>
         <h2>Selected video projects</h2>
+        <p class="section-intro">
+          A small collection of editing practice focused on rhythm, clean cuts,
+          and clear visual storytelling.
+        </p>
       </div>
 
       <!--
@@ -68,10 +73,22 @@
       <div id="portfolioGrid" class="portfolio-grid"></div>
     </section>
 
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">About Me</p>
+        <h2>Learning video editing through short-form projects.</h2>
+      </div>
+      <p class="about-text">
+        I am currently learning video editing and practicing how pacing,
+        transitions, music timing, and visual choices can make a short video
+        feel more clear and engaging.
+      </p>
+    </section>
+
     <section id="skills" class="section">
       <div class="section-heading">
         <p class="eyebrow">Skills</p>
-        <h2>Video editing skills I am practicing</h2>
+        <h2>Editing skills I am practicing</h2>
       </div>
 
       <div class="skills-grid" aria-label="Video editing skills">
@@ -91,16 +108,13 @@
         <p class="eyebrow">Contact</p>
         <h2>Let's connect.</h2>
       </div>
-      <p>
-        Email:
-        <!-- Replace this email with your real contact email. -->
-        <a href="mailto:your-email@example.com">your-email@example.com</a>
+      <p class="contact-text">
+        For editing projects, school work, or portfolio feedback, you can reach me here.
       </p>
       <div class="social-links">
-        <!-- Replace # with your real social media profile links. -->
-        <a href="#" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="#" target="_blank" rel="noreferrer">TikTok</a>
-        <a href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+        <!-- Replace these links if your contact information changes. -->
+        <a href="mailto:difengbuhan2000@gmail.com">Email: difengbuhan2000@gmail.com</a>
+        <a href="https://www.linkedin.com/feed/" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
     </section>
   </main>
@@ -109,6 +123,6 @@
     <p>© 2026 DiFeng Liu. Video Editor Portfolio.</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=youtube-id"></script>
 </body>
 </html>
